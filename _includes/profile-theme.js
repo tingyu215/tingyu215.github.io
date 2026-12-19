@@ -32,7 +32,7 @@
 
     var themeColor = document.querySelector('meta[name="theme-color"]');
     if (themeColor) {
-      themeColor.content = dark ? '#161b20' : '#ffffff';
+      themeColor.content = dark ? '#13181d' : '#fcfcfb';
     }
   }
 

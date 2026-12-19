@@ -11,21 +11,30 @@ redirect_from:
   - /about.html
 ---
 
-I'm a researcher at **Tongyi Lab, Alibaba Group**. My research interests include multimodal foundation models, vision and language, generative models, and parameter-efficient fine-tuning. Feel free to reach out for questions and collaborations.
+I'm a researcher in the **MAI & Qwen Intelligence Team** at **Token Foundry, Alibaba Token Hub**. My research interests include multimodal foundation models, AI agents, vision and language, generative models, and parameter-efficient fine-tuning. Feel free to reach out for questions and collaborations.
 
 Previously, I was a research associate at KU Leuven with [Prof. Tinne Tuytelaars](https://www.esat.kuleuven.be/psi/TT/). I received my PhD from KU Leuven in 2025, advised by [Prof. Marie-Francine Moens](https://people.cs.kuleuven.be/~sien.moens/) and Prof. Tinne Tuytelaars.
 
 <details class="profile-education">
-  <summary>Education &amp; background</summary>
-  <p>I completed my PhD on March 13, 2025. Before that, I obtained my MSc in Artificial Intelligence (2020) and Statistics (2019) from KU Leuven, and my BSc in Applied Mathematics (2017) from Hebei University.</p>
+  <summary><svg class="profile-education__chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg><span>Education &amp; background</span></summary>
+  <dl class="profile-education__list">
+    <dt>2020–2025</dt>
+    <dd><strong>PhD</strong> in Computer Science, KU Leuven</dd>
+    <dt>2017–2020</dt>
+    <dd><strong>MSc</strong> in Artificial Intelligence (2020) &amp; Statistics (2019), KU Leuven</dd>
+    <dt>2013–2017</dt>
+    <dd><strong>BSc</strong> in Applied Mathematics, Hebei University</dd>
+  </dl>
 </details>
 
 ## Selected Publications
 
+<div class="publication-list">
 {% assign selected_publications = site.data.publications | where: "selected", true %}
 {% for publication in selected_publications %}
 {% include publication.html publication=publication %}
 {% endfor %}
+</div>
 
 <div class="publications-footer">
   <span class="publication-note">* Equal contribution</span>

@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Tingyu Qu"
 title_separator          : "-"
 name                     : &name "Tingyu Qu"
-description              : &description "Researcher at Tongyi Lab, Alibaba Group"
+description              : &description "Researcher at Token Foundry, Alibaba Token Hub"
 url                      : https://tingyu215.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "tingyu215/tingyu215.github.io"
@@ -24,10 +24,11 @@ author:
   avatar           : "tingyuqu.jpeg"
   name             : "Tingyu Qu"
   pronouns         : # example: "she/her"  
-  bio              : "Researcher at Tongyi Lab"
+  bio              : "Researcher"
+  team             : "MAI & Qwen Intelligence Team"
   location         : 
   # employer         : "Red Brick University"
-  employer         : "Alibaba Group"
+  employer         : "Token Foundry, Alibaba Token Hub"
   uri              : # URL
   email            : "tingyu.qu@kuleuven.be" 
 

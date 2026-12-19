@@ -21,7 +21,7 @@
       url: 'https://tongyi-mai.github.io/Qwen-Planner-Agent/'
 
 - title: 'MobilePA-Bench: Benchmarking Mobile Planner Agents on Complex Real-World Tasks'
-  authors: 'Yi Zhu\*, Xiongwei Wu\*, Qiyi Wang, **Tingyu Qu**, Jiajun Liu, Sihan Cao, Long Chen, Weigao Sun, Feida Zhu, Yiran Zhong, Steven HOI.'
+  authors: 'Yi Zhu\*, Xiongwei Wu\*, Qiyi Wang, **Tingyu Qu**, Jiajun Liu, Sihan Cao, Long Chen, Weigao Sun, Feida Zhu, Yiran Zhong, Steven Hoi'
   year: 2026
   venue: 'Preprint 2026'
   links:
@@ -33,9 +33,9 @@
       url: 'https://tongyi-mai.github.io/MobilePA-Bench/'
 
 - title: 'Event Interaction in Low-Rank Bottlenecks for Temporal Relation Extraction'
-  authors: 'Wei Sun, **Tingyu Qu**, Jesse Davis, Marie-Francine Moens.'
+  authors: 'Wei Sun, **Tingyu Qu**, Jesse Davis, Marie-Francine Moens'
   year: 2026
-  venue: 'TACL'
+  venue: 'TACL 2026'
   links:
     - label: 'Paper'
       url: 'https://arxiv.org/pdf/2609.06731v1'
@@ -43,7 +43,7 @@
       url: 'https://github.com/VRCMF/CIF'
 
 - title: 'OASIS: Online Sample Selection for Continual Visual Instruction Tuning'
-  authors: 'Minjae Lee\*, Minhyuk Seo\*, **Tingyu Qu**, Tinne Tuytelaars, Jonghyun Choi.'
+  authors: 'Minjae Lee\*, Minhyuk Seo\*, **Tingyu Qu**, Tinne Tuytelaars, Jonghyun Choi'
   year: 2026
   venue: 'ACL 2026'
   links:
@@ -53,7 +53,7 @@
       url: 'https://github.com/snumprlab/oasis'
 
 - title: 'Mitigating Negative Interference in Multilingual Knowledge Editing through Null-Space Constraints'
-  authors: 'Wei Sun, **Tingyu Qu**, Mingxiao Li, Jesse Davis, Marie-Francine Moens.'
+  authors: 'Wei Sun, **Tingyu Qu**, Mingxiao Li, Jesse Davis, Marie-Francine Moens'
   year: 2025
   venue: 'ACL-Findings 2025'
   links:
@@ -63,7 +63,7 @@
       url: 'https://github.com/VRCMF/LangEdit'
 
 - title: 'Towards More Accurate Personalized Image Generation: Addressing Overfitting and Evaluation Bias'
-  authors: 'Mingxiao Li, **Tingyu Qu**, Tinne Tuytelaars, Marie-Francine Moens.'
+  authors: 'Mingxiao Li, **Tingyu Qu**, Tinne Tuytelaars, Marie-Francine Moens'
   year: 2025
   venue: 'Preprint 2025'
   links:
@@ -73,7 +73,7 @@
       url: 'https://github.com/Mingxiao-Li/Towards-More-Accurate-Personalized-Image-Generation'
 
 - title: 'TS-LLaVA: Constructing Visual Tokens through Thumbnail-and-Sampling for Training-Free Video Large Language Models'
-  authors: '**Tingyu Qu**, Mingxiao Li, Tinne Tuytelaars, Marie-Francine Mones'
+  authors: '**Tingyu Qu**, Mingxiao Li, Tinne Tuytelaars, Marie-Francine Moens'
   year: 2024
   venue: 'Preprint 2024'
   selected: false
@@ -97,7 +97,7 @@
       url: 'https://github.com/tingyu215/Routing_VLPEFT'
 
 - title: 'Alleviating Exposure Bias in Diffusion Models through Sampling with Shifted Time Steps'
-  authors: 'Mingxiao Li\*, **Tingyu Qu\***, Ruicong yao, Wei Sun, Marie-Francine Moens'
+  authors: 'Mingxiao Li\*, **Tingyu Qu\***, Ruicong Yao, Wei Sun, Marie-Francine Moens'
   year: 2024
   venue: 'ICLR 2024'
   selected: true
@@ -130,7 +130,7 @@
       url: 'https://github.com/tingyu215/SECLA'
 
 - title: 'A Resampling Method to Improve the Prognostic Model of End-Stage Kidney Disease: A Better Strategy for Imbalanced Data'
-  authors: 'Xi Shi, **Tingyu Qu**, Gijs Van Pottelbergh, Marjan van den Akker, Bart De Moor.'
+  authors: 'Xi Shi, **Tingyu Qu**, Gijs Van Pottelbergh, Marjan van den Akker, Bart De Moor'
   year: 2022
   venue: 'Frontiers in Medicine 2022'
   links:

@@ -1,7 +1,7 @@
 <a class="profile-skip-link" href="#main">Skip to content</a>
 <header class="profile-masthead">
   <nav class="profile-nav" aria-label="Main navigation">
-    <a class="profile-nav__home" href="{{ '/' | relative_url }}"{% if page.profile_home %} aria-current="page"{% endif %}>{{ site.title | escape }}</a>
+    <a class="profile-nav__home{% if page.profile_home %} profile-nav__home--subtle{% endif %}" href="{{ '/' | relative_url }}"{% if page.profile_home %} aria-current="page"{% endif %}>{{ site.title | escape }}</a>
     <div class="profile-nav__actions">
       <ul>
         {% for link in site.data.navigation.main %}

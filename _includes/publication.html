@@ -1,5 +1,6 @@
+{% assign primary_link = include.publication.links | first %}
 <article class="publication">
-  <h3 class="publication__title">{{ include.publication.title | escape }}</h3>
+  <h3 class="publication__title">{% if primary_link %}<a href="{{ primary_link.url | escape }}">{{ include.publication.title | escape }}</a>{% else %}{{ include.publication.title | escape }}{% endif %}</h3>
   <p class="publication__authors">{{ include.publication.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
   <div class="publication__meta">
     <span class="publication__venue">{{ include.publication.venue | escape }}</span>
