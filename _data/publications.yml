@@ -2,8 +2,8 @@
 # Set selected: true to feature a paper on the homepage.
 - title: 'Latent Bridge: Asking for Help Without Words'
   authors: 'Qichao Wang\*, **Tingyu Qu\***, Pengcheng Wu\*, Yiran Zhong, Feida Zhu, Zhiqi Shen, Peilin Zhao, Steven Hoi'
-  year: 2026
-  venue: 'Preprint 2026'
+  year: 2027
+  venue: 'ICLR 2027'
   selected: true
   links:
     - label: 'Paper'
